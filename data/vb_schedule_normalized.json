@@ -1146,6 +1146,41 @@
         }
       ],
       "is_exhibition": false
+    },
+    {
+      "date": "2026-12-03",
+      "time_local": "7:00 PM CST",
+      "home_away": "H",
+      "nu_rank": 1,
+      "opponent": "FDU",
+      "opp_rank": null,
+      "title": "FDU",
+      "arena": "Bob Devaney Sports Center",
+      "city": "Lincoln, Neb.",
+      "arena_key": "bob-devaney-sports-center",
+      "nu_logo": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
+      "opp_logo": "https://huskers.com/imgproxy/2c_Cu7xkh9ETkl53Ugk4gOocPBIk4DIeSvyvm6SbOHE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8wOC8xNy9rcWlpbVNhQ3d5T0NGNTZBWWRMNDR5T2haU1pHNVNUSFY4VzZIcmJ5LnBuZw.png",
+      "tv_logo": "https://huskers.com/imgproxy/aU5zXYil9bFNMw9rp_lS2_t81PsMnwWRdO-mA7iFuGc/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNC8wMi8wNy9xbGlJQ1FlRTBvM1pRcU54UlBuZDhmN3ZQbGxPaGdTQ0VaWFViYk9NLnBuZw.png",
+      "tv": [],
+      "status": "scheduled",
+      "result": null,
+      "result_css": null,
+      "notes": null,
+      "links": [
+        {
+          "title": "Watch",
+          "href": "https://www.espn.com/watch/schedule/_/type/upcoming"
+        },
+        {
+          "title": "Listen",
+          "href": "https://huskers.com/listen"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
+        }
+      ],
+      "is_exhibition": false
     }
   ]
 }

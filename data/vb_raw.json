@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/volleyball/schedule",
-  "scraped_at": "2026-11-29T21:16:23.212523+00:00",
+  "scraped_at": "2026-11-30T20:16:59.396974+00:00",
   "items": [
     {
       "date": null,
@@ -1143,6 +1143,37 @@
         {
           "title": "Recap",
           "href": "https://huskers.com/news/2026/11/25/no-1-huskers-crowned-big-ten-tournament-champions"
+        }
+      ],
+      "divider_text": "vs."
+    },
+    {
+      "date": null,
+      "date_text": "DEC 3",
+      "time_local": "7:00 PM CST",
+      "venue_type": "H",
+      "nu_rank": 1,
+      "opp_rank": null,
+      "opponent_name": "FDU",
+      "city": "Lincoln, Neb.",
+      "arena": "Bob Devaney Sports Center",
+      "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
+      "opponent_logo_url": "https://huskers.com/imgproxy/2c_Cu7xkh9ETkl53Ugk4gOocPBIk4DIeSvyvm6SbOHE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8wOC8xNy9rcWlpbVNhQ3d5T0NGNTZBWWRMNDR5T2haU1pHNVNUSFY4VzZIcmJ5LnBuZw.png",
+      "tv_network_logo_url": "https://huskers.com/imgproxy/aU5zXYil9bFNMw9rp_lS2_t81PsMnwWRdO-mA7iFuGc/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNC8wMi8wNy9xbGlJQ1FlRTBvM1pRcU54UlBuZDhmN3ZQbGxPaGdTQ0VaWFViYk9NLnBuZw.png",
+      "status": "scheduled",
+      "result": null,
+      "links": [
+        {
+          "title": "Watch",
+          "href": "https://www.espn.com/watch/schedule/_/type/upcoming"
+        },
+        {
+          "title": "Listen",
+          "href": "https://huskers.com/listen"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
         }
       ],
       "divider_text": "vs."
