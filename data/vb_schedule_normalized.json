@@ -1184,7 +1184,7 @@
     },
     {
       "date": "2026-12-04",
-      "time_local": "7:00 PM CST",
+      "time_local": null,
       "home_away": "H",
       "nu_rank": 1,
       "opponent": "Miami (Fla.)",
@@ -1195,24 +1195,24 @@
       "arena_key": "bob-devaney-sports-center",
       "nu_logo": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opp_logo": "https://storage.googleapis.com/huskers-com-prod/school_logos/KWkg1TkOkTdrkCAZmlKRaBOLJHgSxPgHyiVVSQ7d.svg",
-      "tv_logo": "https://huskers.com/imgproxy/aU5zXYil9bFNMw9rp_lS2_t81PsMnwWRdO-mA7iFuGc/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNC8wMi8wNy9xbGlJQ1FlRTBvM1pRcU54UlBuZDhmN3ZQbGxPaGdTQ0VaWFViYk9NLnBuZw.png",
+      "tv_logo": null,
       "tv": [],
-      "status": "scheduled",
-      "result": null,
-      "result_css": null,
+      "status": "final",
+      "result": "W 3-0",
+      "result_css": "W",
       "notes": null,
       "links": [
         {
-          "title": "Watch",
-          "href": "https://www.espn.com/watch/schedule"
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/05/dWV2U3AOR8ZfnP32B3ba2QyFnaLTO5HfuOIFfZFV.pdf"
         },
         {
-          "title": "Listen",
-          "href": "https://huskers.com/listen"
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25906"
         },
         {
-          "title": "Live Stats",
-          "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional"
         }
       ],
       "is_exhibition": false
