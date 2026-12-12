@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/volleyball/schedule",
-  "scraped_at": "2026-12-12T00:33:00.054274+00:00",
+  "scraped_at": "2026-12-12T06:31:02.883293+00:00",
   "items": [
     {
       "date": null,
@@ -1218,7 +1218,7 @@
     {
       "date": null,
       "date_text": "DEC 11",
-      "time_local": "8:00 PM CST",
+      "time_local": null,
       "venue_type": "H",
       "nu_rank": 1,
       "opp_rank": 15,
@@ -1227,7 +1227,41 @@
       "arena": "Bob Devaney Sports Center",
       "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opponent_logo_url": "https://storage.googleapis.com/huskers-com-prod/school_logos/NRLrQ2QRpJs6P7Aamzzru2PwTR1qPYHSeHPtEGt8.svg",
-      "tv_network_logo_url": "https://huskers.com/imgproxy/_BYHkKi7Z6tiJuAfd1r2guyvQ2gWZM3HtEi_XQ2F-NY/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvaHR0cHM6L3MzLnVzLWVhc3QtMi5hbWF6b25hd3MuY29tL3NpZGVhcm0ubmV4dGdlbi5zaXRlcy9odXNrZXJzLmNvbS9pbWFnZXMvMjAyMC8zLzIvRVNQTjIucG5nL0ZGN3FOOFpKRkNLV1p3QWlCRDRQZVgwQno0RndrVGlwWW16aUFBdHYucG5n.png",
+      "tv_network_logo_url": null,
+      "status": "final",
+      "result": {
+        "outcome": "W",
+        "sets": "3-1"
+      },
+      "links": [
+        {
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/12/II4N9WywfBS0H9X22v9Wd2wnDdRvz7IFx6UTZ3Zu.pdf"
+        },
+        {
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25907"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/11/no-1-huskers-battle-past-no-15-texas-advance-to-regional-final"
+        }
+      ],
+      "divider_text": "vs."
+    },
+    {
+      "date": null,
+      "date_text": "DEC 13",
+      "time_local": "2:30 PM CST",
+      "venue_type": "H",
+      "nu_rank": 1,
+      "opp_rank": 9,
+      "opponent_name": "Penn State",
+      "city": "Lincoln, Neb.",
+      "arena": "Bob Devaney Sports Center",
+      "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
+      "opponent_logo_url": "https://storage.googleapis.com/huskers-com-prod/school_logos/qGn9HEVHVJ67A03lItqMSItxiyr1TLHXwLwNKoQv.svg",
+      "tv_network_logo_url": "https://huskers.com/imgproxy/0FYIhuQBuQ70qWO3ich4qhs_p-rEAXgkSSmYqN_zIu4/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8xMi8wMy9QY094SE5sV0k3dzd6MG1HM3JWaWxsbEtqaENvSjhKSTQ3RnRMbmtYLnBuZw.png",
       "status": "scheduled",
       "result": null,
       "links": [
@@ -1236,16 +1270,12 @@
           "href": "https://www.espn.com/watch/"
         },
         {
-          "title": "Listen",
-          "href": "https://huskers.com/listen"
-        },
-        {
           "title": "Live Stats",
           "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
         },
         {
-          "title": "Preview",
-          "href": "https://huskers.com/news/2026/12/09/vb-preview-ncaa-regional-semifinal"
+          "title": "Listen",
+          "href": "https://huskers.com/listen"
         }
       ],
       "divider_text": "vs."

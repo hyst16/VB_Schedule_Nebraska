@@ -1219,7 +1219,7 @@
     },
     {
       "date": "2026-12-11",
-      "time_local": "8:00 PM CST",
+      "time_local": null,
       "home_away": "H",
       "nu_rank": 1,
       "opponent": "Texas",
@@ -1230,7 +1230,42 @@
       "arena_key": "bob-devaney-sports-center",
       "nu_logo": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opp_logo": "https://storage.googleapis.com/huskers-com-prod/school_logos/NRLrQ2QRpJs6P7Aamzzru2PwTR1qPYHSeHPtEGt8.svg",
-      "tv_logo": "https://huskers.com/imgproxy/_BYHkKi7Z6tiJuAfd1r2guyvQ2gWZM3HtEi_XQ2F-NY/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvaHR0cHM6L3MzLnVzLWVhc3QtMi5hbWF6b25hd3MuY29tL3NpZGVhcm0ubmV4dGdlbi5zaXRlcy9odXNrZXJzLmNvbS9pbWFnZXMvMjAyMC8zLzIvRVNQTjIucG5nL0ZGN3FOOFpKRkNLV1p3QWlCRDRQZVgwQno0RndrVGlwWW16aUFBdHYucG5n.png",
+      "tv_logo": null,
+      "tv": [],
+      "status": "final",
+      "result": "W 3-1",
+      "result_css": "W",
+      "notes": null,
+      "links": [
+        {
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/12/II4N9WywfBS0H9X22v9Wd2wnDdRvz7IFx6UTZ3Zu.pdf"
+        },
+        {
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25907"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/11/no-1-huskers-battle-past-no-15-texas-advance-to-regional-final"
+        }
+      ],
+      "is_exhibition": false
+    },
+    {
+      "date": "2026-12-13",
+      "time_local": "2:30 PM CST",
+      "home_away": "H",
+      "nu_rank": 1,
+      "opponent": "Penn State",
+      "opp_rank": 9,
+      "title": "Penn State",
+      "arena": "Bob Devaney Sports Center",
+      "city": "Lincoln, Neb.",
+      "arena_key": "bob-devaney-sports-center",
+      "nu_logo": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
+      "opp_logo": "https://storage.googleapis.com/huskers-com-prod/school_logos/qGn9HEVHVJ67A03lItqMSItxiyr1TLHXwLwNKoQv.svg",
+      "tv_logo": "https://huskers.com/imgproxy/0FYIhuQBuQ70qWO3ich4qhs_p-rEAXgkSSmYqN_zIu4/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8xMi8wMy9QY094SE5sV0k3dzd6MG1HM3JWaWxsbEtqaENvSjhKSTQ3RnRMbmtYLnBuZw.png",
       "tv": [],
       "status": "scheduled",
       "result": null,
@@ -1242,16 +1277,12 @@
           "href": "https://www.espn.com/watch/"
         },
         {
-          "title": "Listen",
-          "href": "https://huskers.com/listen"
-        },
-        {
           "title": "Live Stats",
           "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
         },
         {
-          "title": "Preview",
-          "href": "https://huskers.com/news/2026/12/09/vb-preview-ncaa-regional-semifinal"
+          "title": "Listen",
+          "href": "https://huskers.com/listen"
         }
       ],
       "is_exhibition": false
