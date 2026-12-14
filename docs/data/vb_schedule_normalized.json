@@ -1254,7 +1254,7 @@
     },
     {
       "date": "2026-12-13",
-      "time_local": "2:30 PM CST",
+      "time_local": null,
       "home_away": "H",
       "nu_rank": 1,
       "opponent": "Penn State",
@@ -1265,28 +1265,24 @@
       "arena_key": "bob-devaney-sports-center",
       "nu_logo": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opp_logo": "https://storage.googleapis.com/huskers-com-prod/school_logos/qGn9HEVHVJ67A03lItqMSItxiyr1TLHXwLwNKoQv.svg",
-      "tv_logo": "https://huskers.com/imgproxy/0FYIhuQBuQ70qWO3ich4qhs_p-rEAXgkSSmYqN_zIu4/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8xMi8wMy9QY094SE5sV0k3dzd6MG1HM3JWaWxsbEtqaENvSjhKSTQ3RnRMbmtYLnBuZw.png",
+      "tv_logo": null,
       "tv": [],
-      "status": "scheduled",
-      "result": null,
-      "result_css": null,
+      "status": "final",
+      "result": "L 2-3",
+      "result_css": "L",
       "notes": null,
       "links": [
         {
-          "title": "Watch",
-          "href": "https://www.espn.com/watch/"
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/13/PaQjcC2Rnd3jwG8BMspunkbn6XKdhWVg1qEG7VjJ.pdf"
         },
         {
-          "title": "Live Stats",
-          "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25915"
         },
         {
-          "title": "Listen",
-          "href": "https://huskers.com/listen"
-        },
-        {
-          "title": "Preview",
-          "href": "https://huskers.com/news/2026/12/12/vb-preview-ncaa-regional-final"
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/13/no-1-huskers-fall-in-ncaa-regional-final"
         }
       ],
       "is_exhibition": false
